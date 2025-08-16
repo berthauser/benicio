@@ -1,0 +1,51 @@
+/*.v-image {
+    object-fit: cover;  Esto asegura que la imagen cubra todo el contenedor sin distorsionarse 
+}
+*/
+.carousel-container img {
+    position: absolute;
+    transition: opacity 1s ease-in-out;
+    opacity: 1;
+}
+
+.carousel-container img.hidden {
+    opacity: 0;
+}
+
+
+
+/* img {
+    transition: opacity 1s ease-in-out;
+    max-width: 100%;
+} */
+
+/* .fade-image {
+    position: absolute;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.fade-image.show {
+    opacity: 1;
+}
+ */
+/*#image-container {
+    position: relative;
+    width: 100%;  Ajusta el ancho según sea necesario 
+    height: 1526px;  Ajusta la altura según sea necesario 
+    overflow: hidden;
+}
+
+#image-container .image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: opacity 1s ease-in-out;
+    opacity: 0;  Inicia todas las imágenes ocultas 
+}
+
+#image-container .image:first-child {
+    opacity: 1;  Muestra la primera imagen inicialmente 
+}*/
